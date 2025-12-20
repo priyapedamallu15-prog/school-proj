@@ -29,4 +29,28 @@ Home
     <span class="sr-only">Next</span>
   </a>
 </div>
+<div>
+  <table class="table">
+  <thead class="thead-dark">
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Father Name</th>
+      <th scope="col">Join Date</th>
+      <th scope="col">Course</th>
+      <th scope="col">Fees</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for rec in admissiondata %}  
+    <tr>
+      <td>{{rec.st_name}}</td>
+      <td>{{rec.stu_father}}</td>
+      <td>{{rec.joindate}}</td>
+      <td>{{rec.stu_class}}</td>
+      <td>{{rec.fees}}</td>
+    </tr>
+  {% endfor %}
+    </tbody>
+</table>
+</div>
 {% endblock content %}
